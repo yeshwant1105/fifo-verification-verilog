@@ -1,0 +1,16 @@
+# Simulation outputs
+sim/*
+!sim/.gitkeep
+
+# Waveform files
+*.vcd
+
+# Compiled simulation executables
+*.out
+a.out
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
