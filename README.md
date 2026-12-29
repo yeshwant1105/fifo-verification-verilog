@@ -258,7 +258,7 @@ The waveform includes:
 - Monitor activity
 - Scoreboard activity
 
-![FIFO Verification Waveform](images/fifo-verification-waveform.png)
+![FIFO Verification Waveform](images/waveform.png)
 
 ---
 
@@ -269,7 +269,7 @@ The waveform includes:
     +-- docs/
     |
     +-- images/
-    |   +-- fifo-verification-waveform.png
+    |   +-- waveform.png
     |
     +-- rtl/
     |   +-- synchronous_fifo.v
@@ -300,7 +300,7 @@ The waveform includes:
 | `tb/fifo_monitor.v` | Captures DUT activity |
 | `tb/fifo_scoreboard.v` | Reference FIFO model and checking |
 | `tb/fifo_verification_tb.v` | Top-level verification environment |
-| `images/fifo-verification-waveform.png` | GTKWave verification waveform |
+| `images/waveform.png` | GTKWave verification waveform |
 
 ---
 
